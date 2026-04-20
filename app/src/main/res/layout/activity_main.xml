@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#EDE9E6">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- TITLE -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Implicit Intent App"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#000000"
+            android:layout_gravity="center"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- ================= GOOGLE MAPS ================= -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Cari Lokasi (Google Maps)"
+            android:textStyle="bold"
+            android:textColor="#000000"
+            android:layout_marginTop="8dp"/>
+
+        <EditText
+            android:id="@+id/edtMaps"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Contoh: Jayapura"
+            android:textColor="#000000"
+            android:textColorHint="#777777"
+            android:padding="10dp"
+            android:layout_marginTop="4dp"/>
+
+        <Button
+            android:id="@+id/btnMaps"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Buka Maps"
+            android:textColor="#000000"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="16dp"
+            android:backgroundTint="#5B7E3C"/>
+
+        <!-- ================= SHARE TEXT ================= -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Kirim Teks ke Aplikasi Lain"
+            android:textStyle="bold"
+            android:textColor="#000000"
+            android:layout_marginTop="8dp"/>
+
+        <EditText
+            android:id="@+id/edtShare"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Tulis pesan di sini..."
+            android:textColor="#000000"
+            android:textColorHint="#777777"
+            android:padding="10dp"
+            android:layout_marginTop="4dp"/>
+
+        <Button
+            android:id="@+id/btnShare"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Share"
+            android:textColor="#000000"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="16dp"
+            android:backgroundTint="#5B7E3C"/>
+
+        <!-- ================= WEBSITE / APP ================= -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Buka Website / Aplikasi"
+            android:textStyle="bold"
+            android:textColor="#000000"
+            android:layout_marginTop="8dp"/>
+
+        <EditText
+            android:id="@+id/edtWeb"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Contoh: https://www.instagram.com"
+            android:textColor="#000000"
+            android:textColorHint="#777777"
+            android:padding="10dp"
+            android:layout_marginTop="4dp"/>
+
+        <Button
+            android:id="@+id/btnWeb"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Buka"
+            android:textColor="#000000"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="16dp"
+            android:backgroundTint="#5B7E3C"/>
+
+        <!-- ================= CAMERA ================= -->
+        <Button
+            android:id="@+id/btnCamera"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Buka Camera"
+            android:textColor="#000000"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="#5B7E3C"/>
+
+    </LinearLayout>
+
+</ScrollView>
